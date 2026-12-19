@@ -1,0 +1,1352 @@
+{
+  "when": "2026-12-19T23:24:47.443Z",
+  "results": [
+    {
+      "id": "steady-60",
+      "desc": "Steady 60 RPM, 30 fps",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 6.8231551844444445,
+      "firstReading": 1.1333333333333333,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 19,
+        "counting": 15,
+        "measuring": 416
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 401,
+          "p50Win": 0.0000017277709615607744,
+          "p95Win": 0.000006352562387116715,
+          "maxWin": 0.000008862818799807808,
+          "p95Inst": 0.000006352562387116715,
+          "maxInst": 0.000008862818799807808
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 15,
+          "p50Win": 0.000004741061180387381,
+          "p95Win": 0.000024903067858398722,
+          "maxWin": 0.000024903067858398722,
+          "p95Inst": 0.000024903067858398722,
+          "maxInst": 0.000024903067858398722
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "steady-300",
+      "desc": "Steady 300 RPM, 30 fps",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 6.378587402222223,
+      "firstReading": 0.3,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 9,
+        "measuring": 441
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 434,
+          "p50Win": 9.889101227145147e-7,
+          "p95Win": 0.00004314740808429936,
+          "maxWin": 0.00025633527602186254,
+          "p95Inst": 0.00004314740808429936,
+          "maxInst": 0.00025633527602186254
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 5,
+          "p50Win": 0.000016304508752872,
+          "p95Win": 0.000020969657176503156,
+          "maxWin": 0.000020969657176503156,
+          "p95Inst": 0.000020969657176503156,
+          "maxInst": 0.000020969657176503156
+        },
+        {
+          "band": "low (<75%)",
+          "n": 2,
+          "p50Win": 0.000018503655187108356,
+          "p95Win": 0.000018503655187108356,
+          "maxWin": 0.000018503655187108356,
+          "p95Inst": 0.000018503655187108356,
+          "maxInst": 0.000018503655187108356
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "steady-500-60fps",
+      "desc": "Steady 500 RPM, 60 fps",
+      "expect": "measure",
+      "frames": 720,
+      "msPerFrame": 4.941165119444444,
+      "firstReading": 0.15,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 1,
+        "measuring": 711
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 707,
+          "p50Win": 0.000007844764659580505,
+          "p95Win": 0.000024397398743644772,
+          "maxWin": 0.00022911584357711946,
+          "p95Inst": 0.000024397398743644772,
+          "maxInst": 0.00022911584357711946
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 1,
+          "p50Win": 0.000020550852650671915,
+          "p95Win": 0.000020550852650671915,
+          "maxWin": 0.000020550852650671915,
+          "p95Inst": 0.000020550852650671915,
+          "maxInst": 0.000020550852650671915
+        },
+        {
+          "band": "low (<75%)",
+          "n": 3,
+          "p50Win": 0.000060350072156893474,
+          "p95Win": 0.0004391064099195319,
+          "maxWin": 0.0004391064099195319,
+          "p95Inst": 0.0004391064099195319,
+          "maxInst": 0.0004391064099195319
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "steady-900-60fps",
+      "desc": "Steady 900 RPM, 60 fps (0.25 turn/frame)",
+      "expect": "measure",
+      "frames": 720,
+      "msPerFrame": 7.899138861111111,
+      "firstReading": 1.4166666666666667,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 85,
+        "measuring": 635
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 635,
+          "p50Win": 4.968836390162323e-7,
+          "p95Win": 0.00021668767451880436,
+          "maxWin": 0.0003917314852242271,
+          "p95Inst": 0.00021668767451880436,
+          "maxInst": 0.0003917314852242271
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "steady-450-30fps",
+      "desc": "Steady 450 RPM, 30 fps (0.25 turn/frame)",
+      "expect": "measure",
+      "frames": 360,
+      "msPerFrame": 6.184682938888894,
+      "firstReading": 1.3333333333333333,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 40,
+        "measuring": 320
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 304,
+          "p50Win": 5.741640609358001e-7,
+          "p95Win": 0.0000022641999127396655,
+          "maxWin": 0.00012451507256678774,
+          "p95Inst": 0.0000022641999127396655,
+          "maxInst": 0.00012451507256678774
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 16,
+          "p50Win": 0.00016962737338846839,
+          "p95Win": 0.00020492196935871713,
+          "maxWin": 0.00021283613745190955,
+          "p95Inst": 0.00020492196935871713,
+          "maxInst": 0.00021283613745190955
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "slow-8",
+      "desc": "Very slow 8 RPM, 30 fps",
+      "expect": "measure",
+      "frames": 1200,
+      "msPerFrame": 7.391016209166668,
+      "firstReading": 8.2,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 134,
+        "counting": 112,
+        "measuring": 954
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 841,
+          "p50Win": 0.000005275002982418897,
+          "p95Win": 0.000018455910342884962,
+          "maxWin": 0.000027961489476369117,
+          "p95Inst": 0.000018455910342884962,
+          "maxInst": 0.000027961489476369117
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 113,
+          "p50Win": 0.00005669294234822431,
+          "p95Win": 0.00007567943215425199,
+          "maxWin": 0.00007567943215425199,
+          "p95Inst": 0.00007567943215425199,
+          "maxInst": 0.00007567943215425199
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "slow-3",
+      "desc": "Crawling 3 RPM, 30 fps",
+      "expect": "measure",
+      "frames": 2100,
+      "msPerFrame": 5.619392670952379,
+      "firstReading": 21.866666666666667,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 356,
+        "counting": 300,
+        "measuring": 1444
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 1094,
+          "p50Win": 0.0000030038686079277475,
+          "p95Win": 0.000009882137539089323,
+          "maxWin": 0.000010471388921147925,
+          "p95Inst": 0.000009882137539089323,
+          "maxInst": 0.000010471388921147925
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 350,
+          "p50Win": 0.000015351239071481615,
+          "p95Win": 0.000018501311481067262,
+          "maxWin": 0.000018501311481067262,
+          "p95Inst": 0.000018501311481067262,
+          "maxInst": 0.000018501311481067262
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "ramp-up",
+      "desc": "Speeding up 40 -> 400 RPM over 25 s, 30 fps",
+      "expect": "measure",
+      "frames": 840,
+      "msPerFrame": 5.42971370357143,
+      "firstReading": 1.6666666666666667,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 28,
+        "counting": 22,
+        "measuring": 790
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 644,
+          "p50Win": 0.00037075921317417224,
+          "p95Win": 0.0009455803875441944,
+          "maxWin": 0.010011118709937109,
+          "p95Inst": 0.0036903028069651136,
+          "maxInst": 0.010011118709937109
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 76,
+          "p50Win": 0.0009903116765014384,
+          "p95Win": 0.08664746816447932,
+          "maxWin": 0.11727670947867685,
+          "p95Inst": 0.10523316640824192,
+          "maxInst": 0.13998966158092022
+        },
+        {
+          "band": "low (<75%)",
+          "n": 70,
+          "p50Win": 0.025815400008861802,
+          "p95Win": 0.17944408903892428,
+          "maxWin": 0.18042948266189007,
+          "p95Inst": 0.19171360633108098,
+          "maxInst": 0.19872186986000231
+        }
+      ],
+      "wrongConfident": 10,
+      "shownWhenStopped": 0,
+      "pass": false,
+      "problems": [
+        "10 confident-but-wrong frames"
+      ]
+    },
+    {
+      "id": "gusty",
+      "desc": "Gusty wind 200 RPM +/- 30% (gusts over several seconds), 30 fps",
+      "expect": "measure",
+      "frames": 750,
+      "msPerFrame": 5.507951778666669,
+      "firstReading": 0.3333333333333333,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 2,
+        "measuring": 740
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 414,
+          "p50Win": 0.009459776275637972,
+          "p95Win": 0.021386040203411016,
+          "maxWin": 0.031531234724273466,
+          "p95Inst": 0.022366839480979596,
+          "maxInst": 0.0342546821093197
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 252,
+          "p50Win": 0.019382322899998118,
+          "p95Win": 0.028146187791609142,
+          "maxWin": 0.03636956138080235,
+          "p95Inst": 0.029558340960242086,
+          "maxInst": 0.041449485930322376
+        },
+        {
+          "band": "low (<75%)",
+          "n": 74,
+          "p50Win": 0.027390512554683562,
+          "p95Win": 0.041796058126670754,
+          "maxWin": 0.04430734014240105,
+          "p95Inst": 0.04159489752951294,
+          "maxInst": 0.044425934399953126
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": false,
+      "problems": [
+        "high-confidence p95 error 2.1% > 2%"
+      ]
+    },
+    {
+      "id": "extreme-gusts",
+      "desc": "Extreme gusts 200 RPM +/- 40%, changes within one turn, 30 fps",
+      "expect": "mixed",
+      "frames": 750,
+      "msPerFrame": 5.031612890666661,
+      "firstReading": 0.3,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 1,
+        "measuring": 741
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 133,
+          "p50Win": 0.015135594123266495,
+          "p95Win": 0.03446292040287577,
+          "maxWin": 0.05145661188744577,
+          "p95Inst": 0.03713878244943736,
+          "maxInst": 0.05652273149697796
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 158,
+          "p50Win": 0.023385245821059705,
+          "p95Win": 0.04988289733009404,
+          "maxWin": 0.0651496816921874,
+          "p95Inst": 0.052213399980891056,
+          "maxInst": 0.07251091462852051
+        },
+        {
+          "band": "low (<75%)",
+          "n": 450,
+          "p50Win": 0.04593375079818359,
+          "p95Win": 0.14206983442709017,
+          "maxWin": 0.27617474542622206,
+          "p95Inst": 0.1518348800479743,
+          "maxInst": 0.2817265957214177
+        }
+      ],
+      "wrongConfident": 10,
+      "shownWhenStopped": 0,
+      "pass": false,
+      "problems": [
+        "10 confident-but-wrong frames",
+        "high-confidence p95 error 3.4% > 2%"
+      ]
+    },
+    {
+      "id": "sudden-gust",
+      "desc": "Sudden gust 120 -> 260 RPM in 1.5 s, 30 fps",
+      "expect": "measure",
+      "frames": 600,
+      "msPerFrame": 7.259319608333329,
+      "firstReading": 0.6,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 10,
+        "counting": 8,
+        "measuring": 582
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 524,
+          "p50Win": 0.00001065169840768039,
+          "p95Win": 0.006761118539029965,
+          "maxWin": 0.027831664916544506,
+          "p95Inst": 0.006758540887232113,
+          "maxInst": 0.03050947352712493
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 18,
+          "p50Win": 0.022620820577449244,
+          "p95Win": 0.03753469834338281,
+          "maxWin": 0.04340018285995577,
+          "p95Inst": 0.04459310775994136,
+          "maxInst": 0.04975474977543234
+        },
+        {
+          "band": "low (<75%)",
+          "n": 40,
+          "p50Win": 0.05545909153171615,
+          "p95Win": 0.08129051944849923,
+          "maxWin": 0.08291839261095535,
+          "p95Inst": 0.09384243341609463,
+          "maxInst": 0.09898939544855809
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "stopping",
+      "desc": "Slowing 200 RPM -> stopped, then still, 30 fps",
+      "expect": "measure",
+      "frames": 720,
+      "msPerFrame": 5.127751294444442,
+      "firstReading": 0.36666666666666664,
+      "coverage": 0.6389280677009873,
+      "statusCounts": {
+        "searching": 101,
+        "counting": 3,
+        "measuring": 453,
+        "slowing": 82,
+        "lost": 81
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 257,
+          "p50Win": 0.0006013445423308138,
+          "p95Win": 0.005129628307875746,
+          "maxWin": 0.023918339929615576,
+          "p95Inst": 0.00556142807215303,
+          "maxInst": 0.025699785752571726
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 58,
+          "p50Win": 0.0010857139687285642,
+          "p95Win": 0.010537290620752827,
+          "maxWin": 0.02833918241417346,
+          "p95Inst": 0.012242464697565998,
+          "maxInst": 0.02886856663187504
+        },
+        {
+          "band": "low (<75%)",
+          "n": 138,
+          "p50Win": 0.0022866680876706385,
+          "p95Win": 1.8040846009694107,
+          "maxWin": 3.937988000720279,
+          "p95Inst": 2.4518249321287153,
+          "maxInst": 7.430852556522263
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "blur",
+      "desc": "Motion blur (1/250 s exposure), 250 RPM, 30 fps",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 6.388419091111104,
+      "firstReading": 0.3,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 1,
+        "measuring": 441
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 437,
+          "p50Win": 0.000012613644624593689,
+          "p95Win": 0.000033532518183960744,
+          "maxWin": 0.00007267397971497757,
+          "p95Inst": 0.000033532518183960744,
+          "maxInst": 0.00007267397971497757
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 3,
+          "p50Win": 0.00006054781933357844,
+          "p95Win": 0.00007135556904722762,
+          "maxWin": 0.00007135556904722762,
+          "p95Inst": 0.00007135556904722762,
+          "maxInst": 0.00007135556904722762
+        },
+        {
+          "band": "low (<75%)",
+          "n": 1,
+          "p50Win": 0.00039022729024213733,
+          "p95Win": 0.00039022729024213733,
+          "maxWin": 0.00039022729024213733,
+          "p95Inst": 0.00039022729024213733,
+          "maxInst": 0.00039022729024213733
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "heavy-blur",
+      "desc": "Heavy motion blur (1/60 s exposure), 250 RPM, 30 fps",
+      "expect": "refuse",
+      "frames": 450,
+      "msPerFrame": 8.24189404888887,
+      "firstReading": null,
+      "coverage": 0,
+      "statusCounts": {
+        "searching": 450
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "dim",
+      "desc": "Dim light (30% brightness, 3x noise), 150 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 7.561377013333323,
+      "firstReading": 0.4666666666666667,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 9,
+        "counting": 5,
+        "measuring": 436
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 431,
+          "p50Win": 0.00003896145057448545,
+          "p95Win": 0.00010042015161294178,
+          "maxWin": 0.0002645201741040637,
+          "p95Inst": 0.00010042015161294178,
+          "maxInst": 0.0002645201741040637
+        },
+        {
+          "band": "low (<75%)",
+          "n": 5,
+          "p50Win": 0.00024645468052388725,
+          "p95Win": 0.0005514693683178015,
+          "maxWin": 0.0005514693683178015,
+          "p95Inst": 0.0005514693683178015,
+          "maxInst": 0.0005514693683178015
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "very-dark",
+      "desc": "Very dark (12% brightness, heavy noise), 150 RPM",
+      "expect": "refuse",
+      "frames": 450,
+      "msPerFrame": 9.807721295555561,
+      "firstReading": null,
+      "coverage": 0,
+      "statusCounts": {
+        "searching": 115,
+        "counting": 265,
+        "lost": 70
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "hand-shake",
+      "desc": "Hand-held shake (~4 px drift + tremor), 200 RPM",
+      "expect": "measure",
+      "frames": 600,
+      "msPerFrame": 8.166845851666658,
+      "firstReading": 0.36666666666666664,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 3,
+        "measuring": 589
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 584,
+          "p50Win": 0.00008828032650669115,
+          "p95Win": 0.00017304376639160068,
+          "maxWin": 0.0008826336534875168,
+          "p95Inst": 0.00017304376639160068,
+          "maxInst": 0.0008826336534875168
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 4,
+          "p50Win": 0.0006336022258511775,
+          "p95Win": 0.0011650049742064539,
+          "maxWin": 0.0011650049742064539,
+          "p95Inst": 0.0011650049742064539,
+          "maxInst": 0.0011650049742064539
+        },
+        {
+          "band": "low (<75%)",
+          "n": 1,
+          "p50Win": 0.0016241557034543065,
+          "p95Win": 0.0016241557034543065,
+          "maxWin": 0.0016241557034543065,
+          "p95Inst": 0.0016241557034543065,
+          "maxInst": 0.0016241557034543065
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "big-shake",
+      "desc": "Very shaky hands (~12 px), gusty 180 RPM",
+      "expect": "measure",
+      "frames": 600,
+      "msPerFrame": 8.178739916666673,
+      "firstReading": 0.4,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 4,
+        "measuring": 588
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 130,
+          "p50Win": 0.014829674081524042,
+          "p95Win": 0.03970715797938783,
+          "maxWin": 0.05075634716549917,
+          "p95Inst": 0.04323369619292178,
+          "maxInst": 0.055396347042466695
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 154,
+          "p50Win": 0.025677691678299867,
+          "p95Win": 0.05307263850635753,
+          "maxWin": 0.06750592727637543,
+          "p95Inst": 0.05418540574184885,
+          "maxInst": 0.07546326402876596
+        },
+        {
+          "band": "low (<75%)",
+          "n": 304,
+          "p50Win": 0.03775156865265211,
+          "p95Win": 0.10335572210821782,
+          "maxWin": 0.16586287146725687,
+          "p95Inst": 0.10773821283182476,
+          "maxInst": 0.17729950383598933
+        }
+      ],
+      "wrongConfident": 12,
+      "shownWhenStopped": 0,
+      "pass": false,
+      "problems": [
+        "12 confident-but-wrong frames",
+        "high-confidence p95 error 4.0% > 2%"
+      ]
+    },
+    {
+      "id": "angled",
+      "desc": "Rotor seen at a steep angle (ellipse 0.5), 180 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 6.510485506666656,
+      "firstReading": 0.4,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 4,
+        "measuring": 438
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 423,
+          "p50Win": 0.0038186444845228116,
+          "p95Win": 0.004588430710614786,
+          "maxWin": 0.004781799496164909,
+          "p95Inst": 0.004588430710614786,
+          "maxInst": 0.004781799496164909
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 5,
+          "p50Win": 0.009272860713370159,
+          "p95Win": 0.011659073263966648,
+          "maxWin": 0.011659073263966648,
+          "p95Inst": 0.011659073263966648,
+          "maxInst": 0.011659073263966648
+        },
+        {
+          "band": "low (<75%)",
+          "n": 10,
+          "p50Win": 0.004310155226142519,
+          "p95Win": 0.011938280021610757,
+          "maxWin": 0.011938280021610757,
+          "p95Inst": 0.011938280021610757,
+          "maxInst": 0.011938280021610757
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "pole-in-front",
+      "desc": "Post in front hides marker each turn, 220 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 4.85586323333335,
+      "firstReading": 0.36666666666666664,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 11,
+        "measuring": 439
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 266,
+          "p50Win": 0.00006624051753618687,
+          "p95Win": 0.00013844352432360293,
+          "maxWin": 0.00019960118210814347,
+          "p95Inst": 0.00013844352432360293,
+          "maxInst": 0.00019960118210814347
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 170,
+          "p50Win": 0.00005763743149032052,
+          "p95Win": 0.00015566910027266866,
+          "maxWin": 0.00023095341227562214,
+          "p95Inst": 0.00015566910027266866,
+          "maxInst": 0.00023095341227562214
+        },
+        {
+          "band": "low (<75%)",
+          "n": 3,
+          "p50Win": 0.00017737367529739665,
+          "p95Win": 0.00018939790244342124,
+          "maxWin": 0.00018939790244342124,
+          "p95Inst": 0.00018939790244342124,
+          "maxInst": 0.00018939790244342124
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "hand-block",
+      "desc": "Something blocks the view for 1.5 s, 150 RPM",
+      "expect": "measure",
+      "frames": 540,
+      "msPerFrame": 4.711062824074071,
+      "firstReading": 0.4666666666666667,
+      "coverage": 0.8897338403041825,
+      "statusCounts": {
+        "searching": 9,
+        "counting": 37,
+        "measuring": 468,
+        "slowing": 15,
+        "lost": 11
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 447,
+          "p50Win": 0.0000013120092658406672,
+          "p95Win": 0.0007856842383277277,
+          "maxWin": 0.002902973078573533,
+          "p95Inst": 0.0007856842383277277,
+          "maxInst": 0.002902973078573533
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 8,
+          "p50Win": 0.000009946500420028314,
+          "p95Win": 0.0023007519111706643,
+          "maxWin": 0.0023007519111706643,
+          "p95Inst": 0.0023007519111706643,
+          "maxInst": 0.0023007519111706643
+        },
+        {
+          "band": "low (<75%)",
+          "n": 13,
+          "p50Win": 0.0007803852820065534,
+          "p95Win": 0.0026302409379851117,
+          "maxWin": 0.0033245864148955208,
+          "p95Inst": 0.0026302409379851117,
+          "maxInst": 0.0033245864148955208
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "red-distractor",
+      "desc": "Red + pink objects in scene, red marker, 120 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 5.319233868888889,
+      "firstReading": 0.6,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 10,
+        "counting": 8,
+        "measuring": 432
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 425,
+          "p50Win": 0.000002802138648642464,
+          "p95Win": 0.000014167881451143671,
+          "maxWin": 0.00004527250545483715,
+          "p95Inst": 0.000014167881451143671,
+          "maxInst": 0.00004527250545483715
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 7,
+          "p50Win": 0.000025082609661689996,
+          "p95Win": 0.00005808175960500724,
+          "maxWin": 0.00005808175960500724,
+          "p95Inst": 0.00005808175960500724,
+          "maxInst": 0.00005808175960500724
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "dropped-frames",
+      "desc": "15% dropped frames + 4 ms timestamp jitter, 250 RPM",
+      "expect": "measure",
+      "frames": 374,
+      "msPerFrame": 5.219304628342253,
+      "firstReading": 0.36666666666666664,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "measuring": 366
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 43,
+          "p50Win": 0.0015763695392550972,
+          "p95Win": 0.0036488198315009867,
+          "maxWin": 0.004404624978646552,
+          "p95Inst": 0.0036488198315009867,
+          "maxInst": 0.004404624978646552
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 125,
+          "p50Win": 0.0012358573212027295,
+          "p95Win": 0.0029797026703245136,
+          "maxWin": 0.006994223562835827,
+          "p95Inst": 0.0029797026703245136,
+          "maxInst": 0.006994223562835827
+        },
+        {
+          "band": "low (<75%)",
+          "n": 198,
+          "p50Win": 0.0013098027295565088,
+          "p95Win": 0.009756672064771465,
+          "maxWin": 0.0265389494105068,
+          "p95Inst": 0.009756672064771465,
+          "maxInst": 0.0265389494105068
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "wooden-blades",
+      "desc": "Wooden (orange-brown) blades, pink marker, 160 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 5.63223803777778,
+      "firstReading": 0.4666666666666667,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 6,
+        "measuring": 436
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 431,
+          "p50Win": 0.000006788273679347867,
+          "p95Win": 0.000023740970971708465,
+          "maxWin": 0.00006078417028696492,
+          "p95Inst": 0.000023740970971708465,
+          "maxInst": 0.00006078417028696492
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 4,
+          "p50Win": 0.00004905076465782088,
+          "p95Win": 0.000050861683875247365,
+          "maxWin": 0.000050861683875247365,
+          "p95Inst": 0.000050861683875247365,
+          "maxInst": 0.000050861683875247365
+        },
+        {
+          "band": "low (<75%)",
+          "n": 1,
+          "p50Win": 0.00014826511646184314,
+          "p95Win": 0.00014826511646184314,
+          "maxWin": 0.00014826511646184314,
+          "p95Inst": 0.00014826511646184314,
+          "maxInst": 0.00014826511646184314
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "small-far",
+      "desc": "Small rotor far away (marker 4 px), 200 RPM",
+      "expect": "measure",
+      "frames": 450,
+      "msPerFrame": 4.635407304444428,
+      "firstReading": 0.36666666666666664,
+      "coverage": 1,
+      "statusCounts": {
+        "searching": 8,
+        "counting": 3,
+        "measuring": 439
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 432,
+          "p50Win": 0.000002229503645025943,
+          "p95Win": 0.000011988268718283735,
+          "maxWin": 0.000029672343274995682,
+          "p95Inst": 0.000011988268718283735,
+          "maxInst": 0.000029672343274995682
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 4,
+          "p50Win": 0.000005392526944518749,
+          "p95Win": 0.000018844872209911044,
+          "maxWin": 0.000018844872209911044,
+          "p95Inst": 0.000018844872209911044,
+          "maxInst": 0.000018844872209911044
+        },
+        {
+          "band": "low (<75%)",
+          "n": 3,
+          "p50Win": 0.00009106580634735905,
+          "p95Win": 0.00016027993662035556,
+          "maxWin": 0.00016027993662035556,
+          "p95Inst": 0.00016027993662035556,
+          "maxInst": 0.00016027993662035556
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "too-fast-ramp",
+      "desc": "Speeds up past camera limit (300 -> 1500 -> 300 RPM), 30 fps",
+      "expect": "mixed",
+      "frames": 900,
+      "msPerFrame": 4.920202253333344,
+      "firstReading": 0.3,
+      "coverage": 0.4118967452300786,
+      "statusCounts": {
+        "searching": 9,
+        "measuring": 367,
+        "too-fast": 375,
+        "counting": 149
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 220,
+          "p50Win": 0.000031223413555684,
+          "p95Win": 0.002129505973234863,
+          "maxWin": 0.03710563858669514,
+          "p95Inst": 0.0020760885940103273,
+          "maxInst": 0.04167894794464154
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 25,
+          "p50Win": 0.001133965788881058,
+          "p95Win": 0.027310355351051654,
+          "maxWin": 0.039500716159546034,
+          "p95Inst": 0.029370371662970948,
+          "maxInst": 0.039500716159546034
+        },
+        {
+          "band": "low (<75%)",
+          "n": 122,
+          "p50Win": 0.6394059320425008,
+          "p95Win": 0.7338451125075416,
+          "maxWin": 0.754296386298953,
+          "p95Inst": 0.7347377931128665,
+          "maxInst": 0.7552808238948603
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "starts-too-fast",
+      "desc": "Already spinning 1300 RPM at start, 30 fps (beyond limit)",
+      "expect": "refuse",
+      "frames": 360,
+      "msPerFrame": 5.072021363888861,
+      "firstReading": null,
+      "coverage": 0,
+      "statusCounts": {
+        "searching": 8,
+        "too-fast": 352
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    },
+    {
+      "id": "starts-way-too-fast",
+      "desc": "Already spinning 1700 RPM at start, 30 fps (near 1 turn/frame)",
+      "expect": "refuse",
+      "frames": 360,
+      "msPerFrame": 5.748334841666696,
+      "firstReading": null,
+      "coverage": 0,
+      "statusCounts": {
+        "searching": 360
+      },
+      "bands": [
+        {
+          "band": "high (>=90%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "fair (75-89%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        },
+        {
+          "band": "low (<75%)",
+          "n": 0,
+          "p50Win": null,
+          "p95Win": null,
+          "maxWin": null,
+          "p95Inst": null,
+          "maxInst": null
+        }
+      ],
+      "wrongConfident": 0,
+      "shownWhenStopped": 0,
+      "pass": true,
+      "problems": []
+    }
+  ],
+  "pooled": [
+    {
+      "band": "high (>=90%)",
+      "n": 9591,
+      "p50Win": 0.0000073725221485521075,
+      "p95Win": 0.007829179510771361,
+      "p99Win": 0.022344050082445433,
+      "p95Inst": 0.00826103176466709
+    },
+    {
+      "band": "fair (75-89%)",
+      "n": 2637,
+      "p50Win": 0.000044749531813631,
+      "p95Win": 0.030211647226381602,
+      "p99Win": 0.05151162584984011,
+      "p95Inst": 0.030564725067020182
+    },
+    {
+      "band": "low (<75%)",
+      "n": 1438,
+      "p50Win": 0.029664123964972595,
+      "p95Win": 0.6485535535617075,
+      "p99Win": 1.281834469212831,
+      "p95Inst": 0.6486374496639129
+    }
+  ]
+}
