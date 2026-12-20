@@ -11,7 +11,12 @@ let wakeLock = null;
 let timeSource = null; // 'capture' | 'media' | 'clock'
 let lastMediaTime = -1;
 
-const ui = mountMeter(screen, { onStart: start, onStop: stop });
+const ui = mountMeter(screen, {
+  onStart: start,
+  onStop: stop,
+  onTap: (x, y) => proc.tapZoom(x, y),
+  onZoomOut: () => proc.zoomOut(),
+});
 
 async function start() {
   if (running) return;
@@ -44,7 +49,7 @@ async function start() {
     return;
   }
   running = true;
-  proc.reset();
+  proc.zoomOut();
   timeSource = null;
   lastMediaTime = -1;
   ui.setRunning(true);
@@ -73,9 +78,11 @@ function stopCamera() {
 }
 
 async function openCamera() {
-  // Ask for 60 frames a second where the phone allows it: it doubles the
-  // fastest speed that can be measured.
+  // Ask for 60 frames a second where the phone allows it (it doubles the
+  // fastest speed that can be measured) and a sharp picture (for zooming in
+  // on a small, distant generator).
   const tries = [
+    { facingMode: { ideal: 'environment' }, width: { ideal: 1920 }, height: { ideal: 1080 }, frameRate: { ideal: 60 } },
     { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 720 }, frameRate: { ideal: 60 } },
     { facingMode: { ideal: 'environment' }, width: { ideal: 1280 }, height: { ideal: 720 } },
     { facingMode: 'environment' },
@@ -139,7 +146,7 @@ function onFrame(t, dedupe) {
   const w = video.videoWidth;
   const h = video.videoHeight;
   if (w && h) {
-    const out = proc.process(video, w, h, t, { dedupe });
+    const out = proc.process(video, w, h, t, { dedupe, screenW: screen.clientWidth, screenH: screen.clientHeight });
     if (out) ui.update(out.res, out.view);
   }
   scheduleNext();

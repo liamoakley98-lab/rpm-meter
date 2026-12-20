@@ -18,6 +18,22 @@ The camera only works over **HTTPS**. Any static host works, for example GitHub
 Pages or Netlify. Upload the folder as it is; there is no build step.
 On the iPhone: open the address in Safari, tap Share, then **Add to Home Screen**.
 
+## Tap to zoom
+
+During measuring, tap the wind generator on the screen:
+- if the rotor has already been found, the view zooms so the whole rotor fits
+  the screen, centred on it;
+- if not, it zooms in 2× where tapped (tap again for up to 4×).
+
+Only the zoomed area is measured, so other pink/red things (and reflections
+in window glass) outside it are ignored. The iPhone 11 has no zoom lens, so this is
+a digital zoom: the app asks for a 1080p picture so that zooming keeps detail.
+**Zoom out** returns to the full view. Safari doesn't let web apps choose the
+camera's focus point, so focus is left to the phone.
+
+Through a window: hold the phone close to the glass and turn off lamps or the
+TV that reflect in it.
+
 ## How it measures
 
 1. **Find the sticker.** Pixels with a strong pink/red colour are picked out.
@@ -97,7 +113,11 @@ dropped frames, timestamp jitter and speeds beyond the camera's limit.
   (Playwright) with a fake camera playing simulated video at 180 RPM.
   All 24 readings showed 180 RPM; the offline service worker installed and STOP
   turned the camera off. This proves the camera → screen path in Chromium only.
-- `demo.html` was checked the same way.
+- `node tests/e2e-zoom.cjs`: fake camera showing a **small, distant**
+  generator off to one side at 400 RPM, plus a pink reflection. Before
+  zooming it read 400 RPM at 86% (fair); after tapping it, 14/14 readings
+  were 400 RPM at 99%. Zoom out restored the full view.
+- `demo.html` was checked the same way, including tapping to zoom.
 
 ## Not yet tested on a physical iPhone
 

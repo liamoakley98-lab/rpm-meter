@@ -1,12 +1,12 @@
 {
-  "when": "2026-12-19T23:24:47.443Z",
+  "when": "2026-12-20T12:43:01.830Z",
   "results": [
     {
       "id": "steady-60",
       "desc": "Steady 60 RPM, 30 fps",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 6.8231551844444445,
+      "msPerFrame": 5.557971411111112,
       "firstReading": 1.1333333333333333,
       "coverage": 1,
       "statusCounts": {
@@ -53,7 +53,7 @@
       "desc": "Steady 300 RPM, 30 fps",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 6.378587402222223,
+      "msPerFrame": 5.410192195555556,
       "firstReading": 0.3,
       "coverage": 1,
       "statusCounts": {
@@ -99,7 +99,7 @@
       "desc": "Steady 500 RPM, 60 fps",
       "expect": "measure",
       "frames": 720,
-      "msPerFrame": 4.941165119444444,
+      "msPerFrame": 5.547630202777778,
       "firstReading": 0.15,
       "coverage": 1,
       "statusCounts": {
@@ -146,7 +146,7 @@
       "desc": "Steady 900 RPM, 60 fps (0.25 turn/frame)",
       "expect": "measure",
       "frames": 720,
-      "msPerFrame": 7.899138861111111,
+      "msPerFrame": 5.406310681944443,
       "firstReading": 1.4166666666666667,
       "coverage": 1,
       "statusCounts": {
@@ -192,7 +192,7 @@
       "desc": "Steady 450 RPM, 30 fps (0.25 turn/frame)",
       "expect": "measure",
       "frames": 360,
-      "msPerFrame": 6.184682938888894,
+      "msPerFrame": 8.13591959722222,
       "firstReading": 1.3333333333333333,
       "coverage": 1,
       "statusCounts": {
@@ -238,7 +238,7 @@
       "desc": "Very slow 8 RPM, 30 fps",
       "expect": "measure",
       "frames": 1200,
-      "msPerFrame": 7.391016209166668,
+      "msPerFrame": 5.466984136666668,
       "firstReading": 8.2,
       "coverage": 1,
       "statusCounts": {
@@ -285,7 +285,7 @@
       "desc": "Crawling 3 RPM, 30 fps",
       "expect": "measure",
       "frames": 2100,
-      "msPerFrame": 5.619392670952379,
+      "msPerFrame": 4.81154872095238,
       "firstReading": 21.866666666666667,
       "coverage": 1,
       "statusCounts": {
@@ -332,7 +332,7 @@
       "desc": "Speeding up 40 -> 400 RPM over 25 s, 30 fps",
       "expect": "measure",
       "frames": 840,
-      "msPerFrame": 5.42971370357143,
+      "msPerFrame": 4.924042405952388,
       "firstReading": 1.6666666666666667,
       "coverage": 1,
       "statusCounts": {
@@ -381,7 +381,7 @@
       "desc": "Gusty wind 200 RPM +/- 30% (gusts over several seconds), 30 fps",
       "expect": "measure",
       "frames": 750,
-      "msPerFrame": 5.507951778666669,
+      "msPerFrame": 4.797574553333329,
       "firstReading": 0.3333333333333333,
       "coverage": 1,
       "statusCounts": {
@@ -430,7 +430,7 @@
       "desc": "Extreme gusts 200 RPM +/- 40%, changes within one turn, 30 fps",
       "expect": "mixed",
       "frames": 750,
-      "msPerFrame": 5.031612890666661,
+      "msPerFrame": 5.703356629333332,
       "firstReading": 0.3,
       "coverage": 1,
       "statusCounts": {
@@ -480,7 +480,7 @@
       "desc": "Sudden gust 120 -> 260 RPM in 1.5 s, 30 fps",
       "expect": "measure",
       "frames": 600,
-      "msPerFrame": 7.259319608333329,
+      "msPerFrame": 6.641134951666658,
       "firstReading": 0.6,
       "coverage": 1,
       "statusCounts": {
@@ -527,7 +527,7 @@
       "desc": "Slowing 200 RPM -> stopped, then still, 30 fps",
       "expect": "measure",
       "frames": 720,
-      "msPerFrame": 5.127751294444442,
+      "msPerFrame": 5.01313284027778,
       "firstReading": 0.36666666666666664,
       "coverage": 0.6389280677009873,
       "statusCounts": {
@@ -576,7 +576,7 @@
       "desc": "Motion blur (1/250 s exposure), 250 RPM, 30 fps",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 6.388419091111104,
+      "msPerFrame": 4.774354177777778,
       "firstReading": 0.3,
       "coverage": 1,
       "statusCounts": {
@@ -623,7 +623,7 @@
       "desc": "Heavy motion blur (1/60 s exposure), 250 RPM, 30 fps",
       "expect": "refuse",
       "frames": 450,
-      "msPerFrame": 8.24189404888887,
+      "msPerFrame": 8.054111433333325,
       "firstReading": null,
       "coverage": 0,
       "statusCounts": {
@@ -668,7 +668,7 @@
       "desc": "Dim light (30% brightness, 3x noise), 150 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 7.561377013333323,
+      "msPerFrame": 7.724360702222232,
       "firstReading": 0.4666666666666667,
       "coverage": 1,
       "statusCounts": {
@@ -715,7 +715,7 @@
       "desc": "Very dark (12% brightness, heavy noise), 150 RPM",
       "expect": "refuse",
       "frames": 450,
-      "msPerFrame": 9.807721295555561,
+      "msPerFrame": 8.17801270000001,
       "firstReading": null,
       "coverage": 0,
       "statusCounts": {
@@ -762,7 +762,7 @@
       "desc": "Hand-held shake (~4 px drift + tremor), 200 RPM",
       "expect": "measure",
       "frames": 600,
-      "msPerFrame": 8.166845851666658,
+      "msPerFrame": 6.095420655000004,
       "firstReading": 0.36666666666666664,
       "coverage": 1,
       "statusCounts": {
@@ -809,7 +809,7 @@
       "desc": "Very shaky hands (~12 px), gusty 180 RPM",
       "expect": "measure",
       "frames": 600,
-      "msPerFrame": 8.178739916666673,
+      "msPerFrame": 5.230202296666684,
       "firstReading": 0.4,
       "coverage": 1,
       "statusCounts": {
@@ -859,7 +859,7 @@
       "desc": "Rotor seen at a steep angle (ellipse 0.5), 180 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 6.510485506666656,
+      "msPerFrame": 5.550058037777781,
       "firstReading": 0.4,
       "coverage": 1,
       "statusCounts": {
@@ -906,7 +906,7 @@
       "desc": "Post in front hides marker each turn, 220 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 4.85586323333335,
+      "msPerFrame": 6.029968077777755,
       "firstReading": 0.36666666666666664,
       "coverage": 1,
       "statusCounts": {
@@ -952,7 +952,7 @@
       "desc": "Something blocks the view for 1.5 s, 150 RPM",
       "expect": "measure",
       "frames": 540,
-      "msPerFrame": 4.711062824074071,
+      "msPerFrame": 5.491411098148146,
       "firstReading": 0.4666666666666667,
       "coverage": 0.8897338403041825,
       "statusCounts": {
@@ -1001,7 +1001,7 @@
       "desc": "Red + pink objects in scene, red marker, 120 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 5.319233868888889,
+      "msPerFrame": 6.057678135555535,
       "firstReading": 0.6,
       "coverage": 1,
       "statusCounts": {
@@ -1048,7 +1048,7 @@
       "desc": "15% dropped frames + 4 ms timestamp jitter, 250 RPM",
       "expect": "measure",
       "frames": 374,
-      "msPerFrame": 5.219304628342253,
+      "msPerFrame": 4.84454917112301,
       "firstReading": 0.36666666666666664,
       "coverage": 1,
       "statusCounts": {
@@ -1094,7 +1094,7 @@
       "desc": "Wooden (orange-brown) blades, pink marker, 160 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 5.63223803777778,
+      "msPerFrame": 6.191713626666655,
       "firstReading": 0.4666666666666667,
       "coverage": 1,
       "statusCounts": {
@@ -1141,7 +1141,7 @@
       "desc": "Small rotor far away (marker 4 px), 200 RPM",
       "expect": "measure",
       "frames": 450,
-      "msPerFrame": 4.635407304444428,
+      "msPerFrame": 4.475268088888875,
       "firstReading": 0.36666666666666664,
       "coverage": 1,
       "statusCounts": {
@@ -1188,7 +1188,7 @@
       "desc": "Speeds up past camera limit (300 -> 1500 -> 300 RPM), 30 fps",
       "expect": "mixed",
       "frames": 900,
-      "msPerFrame": 4.920202253333344,
+      "msPerFrame": 7.87822769444444,
       "firstReading": 0.3,
       "coverage": 0.4118967452300786,
       "statusCounts": {
@@ -1236,7 +1236,7 @@
       "desc": "Already spinning 1300 RPM at start, 30 fps (beyond limit)",
       "expect": "refuse",
       "frames": 360,
-      "msPerFrame": 5.072021363888861,
+      "msPerFrame": 6.235156388888895,
       "firstReading": null,
       "coverage": 0,
       "statusCounts": {
@@ -1282,7 +1282,7 @@
       "desc": "Already spinning 1700 RPM at start, 30 fps (near 1 turn/frame)",
       "expect": "refuse",
       "frames": 360,
-      "msPerFrame": 5.748334841666696,
+      "msPerFrame": 5.020654583333331,
       "firstReading": null,
       "coverage": 0,
       "statusCounts": {

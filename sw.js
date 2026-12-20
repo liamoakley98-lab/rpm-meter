@@ -1,6 +1,6 @@
 // Offline support: keep a copy of the app's own files on the phone.
 // Nothing else is fetched or sent anywhere.
-const CACHE = 'rpm-meter-v1';
+const CACHE = 'rpm-meter-v2';
 const FILES = [
   './',
   'index.html',

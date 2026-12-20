@@ -11,9 +11,11 @@ const proc = new FrameProcessor();
 let running = false;
 
 const ui = mountMeter(phone, {
+  onTap: (x, y) => proc.tapZoom(x, y),
+  onZoomOut: () => proc.zoomOut(),
   onStart: () => {
     running = true;
-    proc.reset();
+    proc.zoomOut();
     ui.setRunning(true);
     lastProc = 0;
   },
@@ -209,7 +211,7 @@ function frame(nowMs) {
     lastProc = t;
     render(t, w, h);
     if (running) {
-      const out = proc.process(scene, w, h, t);
+      const out = proc.process(scene, w, h, t, { screenW: phone.clientWidth, screenH: phone.clientHeight });
       if (out) ui.update(out.res, out.view);
     }
   }

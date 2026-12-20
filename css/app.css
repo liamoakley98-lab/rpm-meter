@@ -161,5 +161,17 @@
   background: var(--low);
   z-index: 2;
 }
+.rpm-app .zoom-out {
+  position: absolute;
+  left: 7cqw;
+  width: 36cqw;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 6cqw);
+  z-index: 2;
+  font-size: 6.5cqw;
+  background: rgba(40, 44, 50, 0.92);
+}
+.rpm-app.zoomed .stop { left: 46cqw; }
+.rpm-app .zoom-out[hidden] { display: none; }
+.rpm-app:not(.running) .zoom-out { display: none; }
 .rpm-app:not(.running) .hud, .rpm-app:not(.running) .msg, .rpm-app:not(.running) .stop { display: none; }
 .rpm-app.running .start { display: none; }
